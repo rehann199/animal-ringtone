@@ -14,6 +14,8 @@ Flutter · Dart · Riverpod · Firebase · Cloudflare Workers · Native Kotlin
 ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
+![Downloads](https://img.shields.io/badge/Google%20Play-50K%2B%20downloads-3DDC84?logo=googleplay&logoColor=white)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -31,7 +33,17 @@ Flutter · Dart · Riverpod · Firebase · Cloudflare Workers · Native Kotlin
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=com.animalringtones.sounds.ringtone&hl=en"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Get%20the%20app-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+  <a href="https://apps.apple.com/us/app/animal-ringtone-sounds-tones/id6786746363"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=apple&logoColor=white" /></a>
 </p>
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Google Play downloads** | **50K+** (the count shown on the Play listing) |
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Animal Ringtones](https://futurewatch.co/contact?type=product&ref=animal-ringtones) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
