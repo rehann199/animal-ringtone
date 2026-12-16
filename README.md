@@ -33,7 +33,6 @@ Flutter · Dart · Riverpod · Firebase · Cloudflare Workers · Native Kotlin
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=com.animalringtones.sounds.ringtone&hl=en"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Get%20the%20app-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
-  <a href="https://apps.apple.com/us/app/animal-ringtone-sounds-tones/id6786746363"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=apple&logoColor=white" /></a>
 </p>
 
 <!-- fw-sale:start -->
